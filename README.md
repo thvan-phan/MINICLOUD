@@ -177,10 +177,10 @@ curl -I http://localhost/blog/blog3.html   # Ngân sách sinh viên
 curl -I http://localhost/blog/blog4.html   # Hướng dẫn thuê trọ lần đầu
 
 # DNS (kỳ vọng trùng IP tĩnh compose, vd web → 172.20.0.10)
-dig @127.0.0.1 -p 1053 web-frontend-server.cloud.local +short
-dig @127.0.0.1 -p 1053 app-backend.cloud.local +short
-dig @127.0.0.1 -p 1053 minio.cloud.local +short
-dig @127.0.0.1 -p 1053 keycloak.cloud.local +short
+dig "@127.0.0.1" -p 1053 web-frontend-server.cloud.local +short
+dig "@127.0.0.1" -p 1053 app-backend.cloud.local +short
+dig "@127.0.0.1" -p 1053 minio.cloud.local +short
+dig "@127.0.0.1" -p 1053 keycloak.cloud.local +short
 ```
 
 - App / Login / Register: http://localhost/ · http://localhost/login · http://localhost/register
